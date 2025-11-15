@@ -1,0 +1,49 @@
+S1A)
+
+BRUTUS: {
+        title: "Senator",
+        region: "Rome",
+        dietaryPreference: "Vegan",
+        pastGifts: ["Silver Dagger", "Marble Bust"]
+    }
+
+S2A)
+
+BRUTUS
+{pastGifts: 'Scroll of Proverbs', pastGifts2: 'Quill'}
+BRUTUS['pastGifts3'] = 'Golden Lyre';
+'Golden Lyre'
+BRUTUS
+{pastGifts: 'Scroll of Proverbs', pastGifts2: 'Quill', pastGifts3: 'Golden Lyre'}
+
+S3A)
+
+const region = {
+    'ANTONY':     'ROME',
+    'CICERO':     'APRINUM',
+    'BRUTUS':     'ROME'
+};
+
+S4A)
+
+const guests2 = guests;
+guests2.CICERO = 'remove';
+
+S5A) 
+
+const ANTONY = {
+    name: "ANTONY",
+    region: "ROME",
+    title: "GENERAL"
+};
+
+
+const generalProfile = ANTONY;
+generalProfile.region = "EGYPT";
+
+console.log(generalProfile.region);
+console.log(ANTONY.region)
+
+Q1A) "EU"
+
+ 
